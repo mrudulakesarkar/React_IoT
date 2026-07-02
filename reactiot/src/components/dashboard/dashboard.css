@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: antiquewhite;
+}
+
+.dashboard{
+    text-align: center;
+    padding: 20px;
+}
+
+.dashboard h1{
+    color: #333;
+    margin-bottom: 30px;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card h1{
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.temp{
+    background-color: #ff6b6b;
+}
+
+.humidity{
+    background-color: #4dabf7;
+}
+
+.gas{
+    background-color: #51cf66;
+}
